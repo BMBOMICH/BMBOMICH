@@ -13,5 +13,5 @@ Planning to release this and next year:
 * PSVL 1.1
 * MyArchetype
 * Circles
-* Sovrex
+* Sovren Code
 * Sovren Terminal
