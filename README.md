@@ -15,3 +15,5 @@ Planning to release this and next year:
 * Circles
 * Sovren Code
 * Sovren Terminal
+
+I WILL FUCKING HUMILIATE YOU BLOOD YOURE PISSING ME OFF
