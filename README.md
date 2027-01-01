@@ -1,6 +1,6 @@
 ### Hi, I'm BMBOMICH (or just BM)
 
-I'm a non-developer who uses AI to create stuff.
+I'm a non-developer who uses AI to create stuff useful to myself.
 
 **My Discord**: `bmbomich_`
 
